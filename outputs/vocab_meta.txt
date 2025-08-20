@@ -1,0 +1,3 @@
+Vocab size: 68152
+Pad index: 0
+UNK index: 1

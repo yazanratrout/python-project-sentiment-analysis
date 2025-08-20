@@ -1,0 +1,16 @@
+Classification Report
+=====================
+              precision    recall  f1-score   support
+
+    Negative     0.9163    0.8704    0.8928     12500
+    Positive     0.8766    0.9205    0.8980     12500
+
+    accuracy                         0.8954     25000
+   macro avg     0.8964    0.8954    0.8954     25000
+weighted avg     0.8964    0.8954    0.8954     25000
+
+
+Confusion Matrix
+================
+10880 1620
+994 11506
